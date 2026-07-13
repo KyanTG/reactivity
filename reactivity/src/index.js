@@ -1,13 +1,16 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
 import reportWebVitals from './reportWebVitals';
+import Heading from './App';
+import Intro from './components/IntroCompontent';
+import MovingBlocks from './components/MovingBlocksComponent'
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <Heading />
+    <Intro />
   </React.StrictMode>
 );
 
